@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+@theme {
+  /* Professional Academic Color Palette */
+  --color-pastel-green-50: #e8f5e9;
+  --color-pastel-green-100: #c8e6c9;
+  --color-pastel-green-200: #a5d6a7;
+  --color-pastel-green-300: #81c784;
+  --color-pastel-green-400: #66bb6a;
+  --color-pastel-green-500: #4caf50;
+  --color-pastel-green-600: #43a047;
+  --color-pastel-green-700: #388e3c;
+  --color-pastel-green-800: #2e7d32;
+  --color-pastel-green-900: #1b5e20;
+
+  --color-earth-50: #faf8f5;
+  --color-earth-100: #f1ebe1;
+  --color-earth-200: #e3d7c3;
+  --color-earth-300: #d1ba9d;
+  --color-earth-400: #bc9a76;
+  --color-earth-500: #a87f5c;
+  --color-earth-600: #8a6648;
+  --color-earth-700: #6f513a;
+  --color-earth-800: #5c4431;
+  --color-earth-900: #4e3a2a;
+
+  --color-cream-50: #fefdfb;
+  --color-cream-100: #fdf9f3;
+  --color-cream-200: #faf3e7;
+  --color-cream-300: #f5e9d4;
+  --color-cream-400: #eed9b8;
+  --color-cream-500: #e3c393;
+  --color-cream-600: #d4a66e;
+  --color-cream-700: #b88750;
+  --color-cream-800: #946b40;
+  --color-cream-900: #785837;
+
+  /* Theme Colors */
+  --color-background: #ffffff;
+  --color-foreground: #1b5e20;
+
+  --color-primary: #2e7d32;
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: #f5f5f5;
+  --color-secondary-foreground: #1b5e20;
+
+  --color-muted: #f1ebe1;
+  --color-muted-foreground: #6f513a;
+
+  --color-accent: #e8f5e9;
+  --color-accent-foreground: #1b5e20;
+
+  --color-destructive: #ef4444;
+  --color-destructive-foreground: #ffffff;
+
+  --color-border: #e0e0e0;
+  --color-input: #e0e0e0;
+  --color-ring: #4caf50;
+
+  --color-card: #ffffff;
+  --color-card-foreground: #1b5e20;
+
+  --color-popover: #ffffff;
+  --color-popover-foreground: #1b5e20;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+}
+
+* {
+  border-color: var(--color-border);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+h5 {
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+h6 {
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Cute scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-muted);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-pastel-green-600);
+}
