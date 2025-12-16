@@ -39,4 +39,4 @@ npm run dev
 ```
 
 4. The frontend `Register` page now POSTs to `/api/register` excluding `profile_picture`. After successful registration it redirects to `/login`.
-  
+  # SmartVegetable00
